@@ -313,6 +313,6 @@ Future projects will demonstrate Playwright execution using Kubernetes Jobs and 
 
 # Author
 
-**Your Name**
+**Sangamnath Ingalalli**
 
 Learning Kubernetes for SDET and Playwright Automation.
