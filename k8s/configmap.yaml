@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: playwright-config
+
+data:
+  BASE_URL: "https://playwright.dev"
+  TIMEOUT: "30000"

@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+
+metadata:
+  name: playwright-pod
+
+spec:
+  restartPolicy: Never
+
+  containers:
+  - name: playwright
+
+    image: YOUR_DOCKER_USERNAME/playwright-runner:v1
+
+    imagePullPolicy: Always
+
+    envFrom:
+    - configMapRef:
+        name: playwright-config

@@ -1,0 +1,34 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+name: playwright-deployment
+
+spec:
+replicas: 1
+
+selector:
+matchLabels:
+app: playwright
+
+template:
+
+metadata:
+labels:
+app: playwright
+
+spec:
+
+restartPolicy: Always
+
+containers:
+
+- name: playwright
+
+image: YOUR_DOCKER_USERNAME/playwright-runner:v1
+
+imagePullPolicy: Always
+
+envFrom:
+- configMapRef:
+name: playwright-config
