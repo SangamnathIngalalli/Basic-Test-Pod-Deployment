@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+
+metadata:
+  name: playwright-job
+
+spec:
+  backoffLimit: 0
+
+  template:
+    spec:
+      restartPolicy: Never
+
+      containers:
+      - name: playwright
+        image: YOUR_DOCKER_USERNAME/playwright-runner:v1
+        imagePullPolicy: Always
+
+        envFrom:
+        - configMapRef:
+            name: playwright-config
